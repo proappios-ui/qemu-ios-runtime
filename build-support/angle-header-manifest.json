@@ -1,0 +1,87 @@
+[
+  {
+    "path": "EGL/egl.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/EGL/egl.h",
+    "sha256": "b9669499729432653659b99ec9e92f3defed9207c480ec7926024f424e693f9a"
+  },
+  {
+    "path": "EGL/eglext.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/EGL/eglext.h",
+    "sha256": "92fe2e491f9374afb88e9c8d96be7288f33f27db97d06610ba5671ea732f8aae"
+  },
+  {
+    "path": "EGL/eglext_angle.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/EGL/eglext_angle.h",
+    "sha256": "0de1616b744a82b1603d573d14b2555dd986016ce8f81e17cd9a80004290c696"
+  },
+  {
+    "path": "EGL/eglplatform.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/EGL/eglplatform.h",
+    "sha256": "b748729767798d85ecf8e1923552879328a76d572327b641ce737549b391cc9c"
+  },
+  {
+    "path": "GLES/egl.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/GLES/egl.h",
+    "sha256": "1ba84c782436b5e103cd1ee8060840846b96ec4727d00944cee59d1c44db0dda"
+  },
+  {
+    "path": "GLES/gl.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/GLES/gl.h",
+    "sha256": "79592c4d0c9fcd6af3470de8acece16c6d2bba43d14926d442cba1eb21bd18e7"
+  },
+  {
+    "path": "GLES/glext.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/GLES/glext.h",
+    "sha256": "f06c15fe13af244f68029b853602ba20387b4f120555342632dd76df32a46631"
+  },
+  {
+    "path": "GLES/glplatform.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/GLES/glplatform.h",
+    "sha256": "857bf0685ecb0dddf692157ea9ef98c95e9f58b5ed0c41b26fd3fe51ed1a3624"
+  },
+  {
+    "path": "GLES2/gl2.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/GLES2/gl2.h",
+    "sha256": "35848b4239ffde5d30744fa2cae62ec6ea55d13c4121a3ded60ca83949ccaece"
+  },
+  {
+    "path": "GLES2/gl2ext.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/GLES2/gl2ext.h",
+    "sha256": "350a30d6402b270a5488a39ffcac0573497cd2f2ccb864e5fbfba522675e2420"
+  },
+  {
+    "path": "GLES2/gl2ext_angle.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/GLES2/gl2ext_angle.h",
+    "sha256": "3eceaada0932949b11915ffe0e4a02fd9da96fbcbb5ddcca83f3d3ed825f3e7a"
+  },
+  {
+    "path": "GLES2/gl2platform.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/GLES2/gl2platform.h",
+    "sha256": "f5da0747540a50be5f44aad264aae45bdf157a192c40f17487dd9a2f99c71b6c"
+  },
+  {
+    "path": "GLES3/gl3.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/GLES3/gl3.h",
+    "sha256": "b3242b203d000ff4cde1d596ca40c7ff190e1775c2c2d1dc22d5b3f4f6d659af"
+  },
+  {
+    "path": "GLES3/gl31.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/GLES3/gl31.h",
+    "sha256": "612fc3a3c483baa3b04dfa6be3cb44217ad5ebb92c3af05531dcac2c159b177a"
+  },
+  {
+    "path": "GLES3/gl32.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/GLES3/gl32.h",
+    "sha256": "e580e7db6bfc6b86860ae6b02fa27eb9acfe6726bab71f9c268568cdbf80baea"
+  },
+  {
+    "path": "GLES3/gl3platform.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/GLES3/gl3platform.h",
+    "sha256": "a9e060dae5a2b11c5a889b679692b7089a10a7e03ebfbb6cf28217f6e322fb08"
+  },
+  {
+    "path": "KHR/khrplatform.h",
+    "url": "https://raw.githubusercontent.com/utmapp/WebKit/ed78ab6e1a37f4f11583a0bd038f22ec91f3ff10/Source/ThirdParty/ANGLE/include/KHR/khrplatform.h",
+    "sha256": "e206a6931f98ffe1c5c7ece69c4f94bbe1c9279243f40cbe7782848a0d3fa2de"
+  }
+]

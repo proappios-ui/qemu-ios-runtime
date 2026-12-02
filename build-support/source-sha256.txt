@@ -1,0 +1,17 @@
+6fc69c01688c9458a57eb9a1664c9aba372ccda420a02bf4429fe610e7e7d591  build-iOS-TCI-arm64/pkg-config-0.29.2.tar.gz
+8c72678628a5dd8782f08ad421d5a441e42c1c5c1b33e0bc211cbfcf1f3b3978  build-iOS-TCI-arm64/libffi-3.5.0.tar.gz
+e6a1b1b589654277ee790cce3734f07876ac4ccfaecbee8afa0b649cf529cc04  build-iOS-TCI-arm64/libiconv-1.16.tar.gz
+ec1705b1e969b83a9f073144ec806151db88127f5e40fe5a94cb6c8fa48996a0  build-iOS-TCI-arm64/gettext-0.22.5.tar.gz
+46fd06ff37db1db64c0dc288d78a3f5efd23ad9ac41561193f983e20937ece03  build-iOS-TCI-arm64/libpng-1.6.48.tar.xz
+b24890e2bb46e12e72a79f7e965f409f4e16466d00e1dd15d93d73ee6b592523  build-iOS-TCI-arm64/libjpeg-turbo-1.5.3.tar.gz
+a07d9e1a57a4279c5ece71c26dc44eea12bd518ea9ff695d53e722997032b614  build-iOS-TCI-arm64/glib-2.83.0.tar.xz
+a7592bef0156d7c27545487a52245669b00cf7e70054505381cff2136d890ca8  build-iOS-TCI-arm64/pixman-0.38.0.tar.gz
+5c557b023230413dfb0756f3137a13e6d726838ccd1430888ad15bfb2b43ea4b  build-iOS-TCI-arm64/openssl-1.1.1b.tar.gz
+4f3d69aefdf2dbaf9825408e452a8a414ffc60494c70633560700398820dc550  build-iOS-TCI-arm64/opus-1.3.tar.gz
+7c42d56fac126929a6a85dbc73ff1db2411d04f104fae9bdea51305663a83fd0  build-iOS-TCI-arm64/zstd-1.5.2.tar.gz
+0bdf5395a6982ae8a20c568603892877437ce3e2d206bf9ab54de29ca417dcc1  build-iOS-TCI-arm64/gstreamer-1.19.1.tar.xz
+80da678df6274a7e63c0adc8788aaa354ec163dc94417cdd1fbd36081205430c  build-iOS-TCI-arm64/gst-plugins-base-1.19.1.tar.xz
+04ffba610d9fd441cfc47dfaa135d70096e60b1046d2119d8db2f8ea0d17d912  build-iOS-TCI-arm64/spice-protocol-0.14.4.tar.xz
+551d4be4a07667cf0543f3c895beb6da8a93ef5a9829f2ae47817be5e616a114  build-iOS-TCI-arm64/spice-0.14.3.tar.bz2
+7c9605290b34152debb842e965a55d2e4fbba4793e536ab677b4027e5dc0ba1a  build-iOS-TCI-arm64/qemu-10.0.12-utm.tar.xz
+3970542143b7c11e6a09a4d2b50f30a133473c41f15ed0bdcc3b7a1c450d9a5c  build-iOS-TCI-arm64/libslirp-v4.9.1.tar.gz

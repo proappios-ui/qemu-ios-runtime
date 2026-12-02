@@ -1,0 +1,384 @@
+[
+  {
+    "id": "qemu",
+    "group": "native",
+    "title": "QEMU (UTM fork)",
+    "version": "10.0.12-utm",
+    "license": "GPL-2.0; see file-specific terms",
+    "files": [
+      "LICENSE",
+      "COPYING.LIB",
+      "COPYING",
+      "subprojects/keycodemapdb/LICENSE.BSD",
+      "subprojects/keycodemapdb/LICENSE.GPL2",
+      "subprojects/libvfio-user/LICENSE",
+      "subprojects/berkeley-testfloat-3/COPYING.txt",
+      "subprojects/berkeley-softfloat-3/COPYING.txt",
+      "docs/about/license.rst",
+      "tests/lcitool/libvirt-ci/COPYING",
+      "tests/uefi-test-tools/LICENSE",
+      "roms/u-boot-sam460ex/COPYING",
+      "roms/u-boot-sam460ex/fs/jffs2/LICENCE",
+      "roms/u-boot-sam460ex/lib/lzma/license.txt",
+      "roms/u-boot-sam460ex/board/ACube/bios_emulator/scitech/src/x86emu/LICENSE",
+      "roms/skiboot/LICENCE",
+      "roms/skiboot/ccan/check_type/LICENSE",
+      "roms/skiboot/ccan/str/LICENSE",
+      "roms/skiboot/ccan/container_of/LICENSE",
+      "roms/skiboot/ccan/short_types/LICENSE",
+      "roms/skiboot/ccan/list/LICENSE",
+      "roms/skiboot/ccan/build_assert/LICENSE",
+      "roms/skiboot/ccan/heap/LICENSE",
+      "roms/skiboot/ccan/array_size/LICENSE",
+      "roms/skiboot/ccan/endian/LICENSE",
+      "roms/skiboot/libmctp/LICENSE",
+      "roms/skiboot/libstb/crypto/mbedtls/LICENSE",
+      "roms/seabios-hppa/COPYING.LESSER",
+      "roms/seabios-hppa/COPYING",
+      "roms/qemu-palcode/COPYING",
+      "roms/edk2/License-History.txt",
+      "roms/edk2/License.txt",
+      "roms/edk2/UnitTestFrameworkPkg/Library/CmockaLib/cmocka/COPYING",
+      "roms/edk2/UnitTestFrameworkPkg/Library/CmockaLib/cmocka/doc/that_style/LICENSE",
+      "roms/edk2/UnitTestFrameworkPkg/Library/CmockaLib/cmocka/cmake/Modules/COPYING-CMAKE-SCRIPTS",
+      "roms/edk2/UnitTestFrameworkPkg/Library/SubhookLib/subhook/LICENSE.txt",
+      "roms/edk2/UnitTestFrameworkPkg/Library/GoogleTestLib/googletest/LICENSE",
+      "roms/edk2/MdeModulePkg/Library/BrotliCustomDecompressLib/brotli/LICENSE",
+      "roms/edk2/MdeModulePkg/Universal/RegularExpressionDxe/oniguruma/COPYING",
+      "roms/edk2/SecurityPkg/DeviceSecurity/SpdmLib/libspdm/LICENSE.md",
+      "roms/edk2/RedfishPkg/Library/JsonLib/jansson/LICENSE",
+      "roms/edk2/MdePkg/Library/MipiSysTLib/mipisyst/LICENSE",
+      "roms/edk2/MdePkg/Library/MipiSysTLib/mipisyst/library/doxygen/License.md",
+      "roms/edk2/OvmfPkg/License.txt",
+      "roms/edk2/OvmfPkg/Bhyve/License.txt",
+      "roms/edk2/BaseTools/Source/C/BrotliCompress/brotli/LICENSE",
+      "roms/edk2/ArmPkg/Library/ArmSoftFloatLib/berkeley-softfloat-3/COPYING.txt",
+      "roms/edk2/CryptoPkg/Library/OpensslLib/openssl/LICENSE.txt",
+      "roms/edk2/CryptoPkg/Library/OpensslLib/openssl/external/perl/Text-Template-1.56/LICENSE",
+      "roms/edk2/CryptoPkg/Library/OpensslLib/openssl/util/perl/OpenSSL/copyright.pm",
+      "roms/edk2/CryptoPkg/Library/MbedTlsLib/mbedtls/LICENSE",
+      "roms/vbootrom/LICENSE",
+      "roms/SLOF/LICENSE",
+      "roms/SLOF/board-qemu/slof/copyright-oss.fs",
+      "roms/SLOF/board-js2x/slof/copyright-oss.fs",
+      "roms/u-boot/fs/jffs2/LICENCE",
+      "roms/u-boot/lib/lzma/license.txt",
+      "roms/u-boot/cmd/license.c",
+      "roms/qboot/LICENSE",
+      "roms/seabios/COPYING.LESSER",
+      "roms/seabios/COPYING",
+      "roms/opensbi/COPYING.BSD",
+      "roms/opensbi/scripts/Kconfiglib/LICENSE.txt",
+      "roms/openbios/COPYING",
+      "roms/openbios/utils/devbios/COPYING",
+      "roms/openbios/Documentation/kernel/COPYING",
+      "roms/ipxe/COPYING.UBDL",
+      "roms/ipxe/COPYING",
+      "roms/ipxe/COPYING.GPLv2",
+      "roms/ipxe/src/include/ipxe/efi/LICENCE",
+      "roms/ipxe/src/util/licence.pl",
+      "roms/QemuMacDrivers/COPYING",
+      "linux-headers/COPYING",
+      "linux-headers/LICENSES/exceptions/Linux-syscall-note",
+      "linux-headers/LICENSES/preferred/GPL-2.0",
+      "linux-headers/LICENSES/preferred/BSD-2-Clause",
+      "linux-headers/LICENSES/preferred/BSD-3-Clause"
+    ],
+    "source_file": "qemu-10.0.12-utm.tar.xz"
+  },
+  {
+    "id": "slirp",
+    "group": "native",
+    "title": "libslirp (Darwin IPv4 patch)",
+    "version": "4.9.1",
+    "license": "BSD-style; see COPYRIGHT",
+    "files": [
+      "COPYRIGHT"
+    ],
+    "source_file": "libslirp-v4.9.1.tar.gz"
+  },
+  {
+    "id": "glib",
+    "group": "native",
+    "title": "GLib / GObject / GIO / GModule",
+    "version": "2.83.0",
+    "license": "LGPL-2.1-or-later; see bundled notices",
+    "files": [
+      "LICENSES/Apache-2.0.txt",
+      "LICENSES/CC0-1.0.txt",
+      "LICENSES/GPL-2.0-or-later.txt",
+      "LICENSES/LGPL-2.1-only.txt",
+      "LICENSES/LGPL-2.1-or-later.txt",
+      "LICENSES/LLVM-exception.txt",
+      "LICENSES/LicenseRef-old-glib-tests.txt",
+      "LICENSES/MIT.txt",
+      "LICENSES/MPL-1.1.txt",
+      "docs/reference/COPYING",
+      "subprojects/gvdb/COPYING",
+      "subprojects/gvdb/LICENSES/LGPL-2.1-or-later.txt"
+    ],
+    "source_file": "glib-2.83.0.tar.xz"
+  },
+  {
+    "id": "gstreamer",
+    "group": "native",
+    "title": "GStreamer / gstbase",
+    "version": "1.19.1",
+    "license": "LGPL-2.1-or-later",
+    "files": [
+      "COPYING"
+    ],
+    "source_file": "gstreamer-1.19.1.tar.xz"
+  },
+  {
+    "id": "gst-plugins-base",
+    "group": "native",
+    "title": "GStreamer Base Plug-ins / gstapp",
+    "version": "1.19.1",
+    "license": "LGPL-2.1-or-later; see bundled notices",
+    "files": [
+      "COPYING",
+      "docs/random/LICENSE",
+      "gst-libs/gst/tag/license-translations.dict",
+      "tests/files/license-uris"
+    ],
+    "source_file": "gst-plugins-base-1.19.1.tar.xz"
+  },
+  {
+    "id": "openssl-native",
+    "group": "native",
+    "title": "OpenSSL / SSLeay (native runtime)",
+    "version": "1.1.1b",
+    "license": "OpenSSL License AND Original SSLeay License",
+    "files": [
+      "LICENSE",
+      "external/perl/Text-Template-1.46/COPYING"
+    ],
+    "source_file": "openssl-1.1.1b.tar.gz"
+  },
+  {
+    "id": "libffi",
+    "group": "native",
+    "title": "libffi",
+    "version": "3.5.0",
+    "license": "MIT",
+    "files": [
+      "LICENSE",
+      "LICENSE-BUILDTOOLS"
+    ],
+    "source_file": "libffi-3.5.0.tar.gz"
+  },
+  {
+    "id": "libiconv",
+    "group": "native",
+    "title": "GNU libiconv",
+    "version": "1.16",
+    "license": "LGPL-2.1-or-later (library); GPL for tools",
+    "files": [
+      "COPYING.LIB",
+      "libcharset/COPYING.LIB",
+      "COPYING"
+    ],
+    "source_file": "libiconv-1.16.tar.gz"
+  },
+  {
+    "id": "gettext",
+    "group": "native",
+    "title": "GNU gettext / libintl",
+    "version": "0.22.5",
+    "license": "LGPL-2.1-or-later (runtime library); GPL for tools",
+    "files": [
+      "COPYING",
+      "gettext-runtime/COPYING",
+      "gettext-runtime/intl/COPYING.LIB",
+      "gettext-runtime/libasprintf/COPYING",
+      "gettext-runtime/libasprintf/COPYING.LIB",
+      "gettext-tools/COPYING",
+      "gettext-tools/gnulib-lib/libxml/COPYING",
+      "gnulib-local/lib/libxml/COPYING",
+      "libtextstyle/COPYING",
+      "libtextstyle/lib/libxml/COPYING"
+    ],
+    "source_file": "gettext-0.22.5.tar.gz"
+  },
+  {
+    "id": "jpeg",
+    "group": "native",
+    "title": "libjpeg-turbo",
+    "version": "1.5.3",
+    "license": "IJG AND BSD-style AND Zlib; see notices",
+    "files": [
+      "LICENSE.md",
+      "release/License.rtf"
+    ],
+    "source_file": "libjpeg-turbo-1.5.3.tar.gz"
+  },
+  {
+    "id": "opus",
+    "group": "native",
+    "title": "Opus",
+    "version": "1.3",
+    "license": "BSD-3-Clause; patent notices included",
+    "files": [
+      "COPYING"
+    ],
+    "source_file": "opus-1.3.tar.gz"
+  },
+  {
+    "id": "pixman",
+    "group": "native",
+    "title": "Pixman",
+    "version": "0.38.0",
+    "license": "MIT-style; see COPYING",
+    "files": [
+      "COPYING"
+    ],
+    "source_file": "pixman-0.38.0.tar.gz"
+  },
+  {
+    "id": "epoxy",
+    "group": "native",
+    "title": "libepoxy",
+    "version": "bf98587477fe68d07b93319ece7b40a7d0e2eabe",
+    "license": "MIT",
+    "files": [
+      "COPYING"
+    ],
+    "source_file": "libepoxy.git.tar.gz"
+  },
+  {
+    "id": "virgl",
+    "group": "native",
+    "title": "virglrenderer",
+    "version": "dd0652b13e589c4c124ea79123a3adcd85173f4f",
+    "license": "MIT-style; see bundled notices",
+    "files": [
+      "COPYING"
+    ],
+    "source_file": "virglrenderer.git.tar.gz"
+  },
+  {
+    "id": "vulkan-loader",
+    "group": "native",
+    "title": "Vulkan Loader",
+    "version": "6df86907be582927507637f3f6003ea58bc34517",
+    "license": "Apache-2.0; see bundled notices",
+    "files": [
+      "LICENSE.txt"
+    ],
+    "source_file": "Vulkan-Loader.git.tar.gz"
+  },
+  {
+    "id": "vulkan-headers",
+    "group": "native",
+    "title": "Vulkan Headers",
+    "version": "v1.4.337",
+    "license": "Apache-2.0 OR MIT; see file notices",
+    "files": [
+      "LICENSE.md",
+      "LICENSES/Apache-2.0.txt",
+      "LICENSES/MIT.txt"
+    ],
+    "source_file": "Vulkan-Headers.tar.gz"
+  },
+  {
+    "id": "zstd",
+    "group": "native",
+    "title": "Zstandard",
+    "version": "1.5.2",
+    "license": "BSD-3-Clause OR GPL-2.0; see COPYING/LICENSE",
+    "files": [
+      "COPYING",
+      "LICENSE",
+      "build/LICENSE"
+    ],
+    "source_file": "zstd-1.5.2.tar.gz"
+  },
+  {
+    "id": "spice",
+    "group": "native",
+    "title": "SPICE server",
+    "version": "0.14.3",
+    "license": "LGPL-2.1-or-later",
+    "files": [
+      "COPYING",
+      "subprojects/spice-common/COPYING"
+    ],
+    "source_file": "spice-0.14.3.tar.bz2"
+  },
+  {
+    "id": "spice-protocol",
+    "group": "native",
+    "title": "SPICE protocol headers",
+    "version": "0.14.4",
+    "license": "BSD-style; see COPYING",
+    "files": [
+      "COPYING"
+    ],
+    "source_file": "spice-protocol-0.14.4.tar.xz"
+  },
+  {
+    "id": "libucontext",
+    "group": "native",
+    "title": "libucontext",
+    "version": "9b1d8f01a6e99166f9808c79966abe10786de8b6",
+    "license": "ISC; see notices",
+    "files": [
+      "LICENSE"
+    ],
+    "source_file": "libucontext.git.tar.gz"
+  },
+  {
+    "id": "libpng",
+    "group": "native",
+    "title": "libpng",
+    "version": "1.6.48",
+    "license": "libpng-2.0; see LICENSE",
+    "files": [
+      "LICENSE",
+      "contrib/gregbook/COPYING",
+      "contrib/gregbook/LICENSE",
+      "contrib/pngminus/LICENSE.txt"
+    ],
+    "source_file": "libpng-1.6.48.tar.xz"
+  },
+  {
+    "id": "pcre2",
+    "group": "native",
+    "title": "PCRE2",
+    "version": "10.44",
+    "license": "BSD-3-Clause; see LICENCE",
+    "files": [
+      "LICENCE",
+      "cmake/COPYING-CMAKE-SCRIPTS",
+      "COPYING"
+    ],
+    "source_file": "pcre2-10.44.tar.bz2"
+  },
+  {
+    "id": "dtc",
+    "group": "native",
+    "title": "Device Tree Compiler / libfdt",
+    "version": "b6910bec11614980a21e46fbccc35934b671bd81",
+    "license": "GPL-2.0-or-later / BSD-2-Clause; see notices",
+    "files": [
+      "BSD-2-Clause",
+      "GPL",
+      "README.license"
+    ],
+    "source_file": "qemu-dtc.tar.gz"
+  },
+  {
+    "id": "utm",
+    "group": "native",
+    "title": "UTM integration sources and patches",
+    "version": "v5.0.9-2",
+    "license": "Apache-2.0; bundled components retain own licenses",
+    "files": [
+      "LICENSE",
+      "Platform/iOS/Settings.bundle/License.plist",
+      "Renderer/LICENSE.txt"
+    ],
+    "source_file": "utm-source.tar.gz"
+  }
+]

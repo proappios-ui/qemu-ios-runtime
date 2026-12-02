@@ -1,0 +1,11 @@
+cmake==3.31.10
+distlib==0.4.4
+Mako==1.4.3
+MarkupSafe==3.0.4
+meson==1.10.0
+ninja==1.13.2
+packaging==26.4
+pyparsing==3.3.3
+PyYAML==6.0.4
+setuptools==84.2.1
+six==1.17.0

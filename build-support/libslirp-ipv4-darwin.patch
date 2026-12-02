@@ -1,0 +1,244 @@
+--- a/src/ip_icmp.c
++++ b/src/ip_icmp.c
+@@ -87,12 +87,50 @@
+     }
+ }
+ 
++static void icmp_reflect_with_ttl(struct mbuf *m, uint8_t ttl);
++
++#ifdef __APPLE__
++/* Darwin also delivers UDP Time Exceeded and Unreachable to ICMP datagram
++ * sockets. Keep one unconnected listener per SLiRP instance. */
++void icmp_listen_udp(Slirp *slirp)
++{
++    struct socket *listener;
++    for (listener = slirp->icmp.so_next; listener != &slirp->icmp;
++         listener = listener->so_next) {
++        if (listener->so_type == IPPROTO_UDP) {
++            return;
++        }
++    }
++
++    listener = socreate(slirp, IPPROTO_UDP);
++    listener->s = slirp_socket(AF_INET, SOCK_DGRAM, IPPROTO_ICMP);
++    if (not_valid_socket(listener->s)) {
++        sofree(listener);
++        return;
++    }
++    slirp_set_nonblock(listener->s);
++    listener->so_state = SS_ISFCONNECTED;
++    slirp_register_poll_socket(listener);
++    slirp_insque(listener, &slirp->icmp);
++}
++#endif
++
+ /* Send ICMP packet to the Internet, and save it to so_m */
+ static int icmp_send(struct socket *so, struct mbuf *m, int hlen)
+ {
+     Slirp *slirp = m->slirp;
+ 
+-    struct sockaddr_in addr;
++    struct sockaddr_in addr = { 0 };
++#ifdef __APPLE__
++    struct ip *request = mtod(m, struct ip *);
++    int ttl = request->ip_ttl - 1;
++    if (ttl <= 0) {
++        icmp_send_error(m, ICMP_TIMXCEED, ICMP_TIMXCEED_INTRANS, 0, NULL);
++        m_free(m);
++        sofree(so);
++        return 0;
++    }
++#endif
+ 
+     /*
+      * The behavior of reading SOCK_DGRAM+IPPROTO_ICMP sockets is inconsistent
+@@ -143,6 +181,15 @@
+ 
+     addr.sin_family = AF_INET;
+     addr.sin_addr = so->so_faddr;
++#ifdef __APPLE__
++    addr.sin_len = sizeof(addr);
++    slirp_set_nonblock(so->s);
++    if (setsockopt(so->s, IPPROTO_IP, IP_TTL, &ttl, sizeof(ttl)) != 0) {
++        icmp_send_error(m, ICMP_UNREACH, ICMP_UNREACH_HOST, 0, NULL);
++        icmp_detach(so);
++        return 0;
++    }
++#endif
+ 
+     slirp_insque(so, &so->slirp->icmp);
+ 
+@@ -448,6 +495,11 @@
+  */
+ void icmp_reflect(struct mbuf *m)
+ {
++    icmp_reflect_with_ttl(m, MAXTTL);
++}
++
++static void icmp_reflect_with_ttl(struct mbuf *m, uint8_t ttl)
++{
+     register struct ip *ip = mtod(m, struct ip *);
+     int hlen = ip->ip_hl << 2;
+     int optlen = hlen - sizeof(struct ip);
+@@ -482,7 +534,7 @@
+         m->m_len -= optlen;
+     }
+ 
+-    ip->ip_ttl = MAXTTL;
++    ip->ip_ttl = ttl;
+     { /* swap */
+         struct in_addr icmp_dst;
+         icmp_dst = ip->ip_dst;
+@@ -493,8 +545,102 @@
+     ip_output((struct socket *)NULL, m);
+ }
+ 
++#ifdef __APPLE__
++static int ipv4_header_length(const uint8_t *packet, size_t length)
++{
++    if (length < sizeof(struct ip) || packet[0] >> 4 != IPVERSION) {
++        return 0;
++    }
++    int hlen = (packet[0] & 15) * 4;
++    return hlen >= sizeof(struct ip) && hlen <= length ? hlen : 0;
++}
++
++static void icmp_receive_darwin(struct socket *so)
++{
++    /* An echo reply may contain a full IPv4 datagram. */
++    uint8_t packet[IP_MAXPACKET];
++    ssize_t length = recv(so->s, packet, sizeof(packet), 0);
++    if (length <= 0) {
++        return;
++    }
++
++    int hlen = ipv4_header_length(packet, length);
++    if (!hlen || length - hlen < ICMP_MINLEN || packet[9] != IPPROTO_ICMP) {
++        return;
++    }
++    struct in_addr sender;
++    memcpy(&sender, packet + 12, sizeof(sender));
++    const uint8_t *response = packet + hlen;
++    if (response[0] == ICMP_ECHOREPLY && so->so_m) {
++        struct ip *request = mtod(so->so_m, struct ip *);
++        int request_hlen = request->ip_hl << 2;
++        const uint8_t *echo = (const uint8_t *)request + request_hlen;
++        if (sender.s_addr == so->so_faddr.s_addr && response[1] == 0 &&
++            length - hlen == so->so_m->m_len - request_hlen &&
++            memcmp(response + 4, echo + 4, length - hlen - 4) == 0) {
++            icmp_reflect_with_ttl(so->so_m, packet[8]);
++            so->so_m = NULL;
++            icmp_detach(so);
++        }
++        return;
++    }
++    if (response[0] != ICMP_TIMXCEED && response[0] != ICMP_UNREACH) {
++        return;
++    }
++
++    const uint8_t *quoted = response + ICMP_MINLEN;
++    size_t quoted_length = length - hlen - ICMP_MINLEN;
++    int quoted_hlen = ipv4_header_length(quoted, quoted_length);
++    if (!quoted_hlen || quoted_length - quoted_hlen < 8 ||
++        (quoted[6] & 0x1f) || quoted[7]) {
++        return;
++    }
++    struct in_addr destination;
++    memcpy(&destination, quoted + 16, sizeof(destination));
++    const uint8_t *transport = quoted + quoted_hlen;
++
++    if (so->so_m && quoted[9] == IPPROTO_ICMP) {
++        struct ip *request = mtod(so->so_m, struct ip *);
++        const uint8_t *echo = (const uint8_t *)request + (request->ip_hl << 2);
++        if (destination.s_addr == so->so_faddr.s_addr &&
++            transport[0] == ICMP_ECHO && memcmp(transport + 4, echo + 4, 4) == 0) {
++            icmp_forward_error(so->so_m, response[0], response[1], 1, NULL, &sender);
++            icmp_detach(so);
++        }
++    } else if (so->so_type == IPPROTO_UDP && quoted[9] == IPPROTO_UDP) {
++        uint16_t source_port, destination_port;
++        memcpy(&source_port, transport, sizeof(source_port));
++        memcpy(&destination_port, transport + 2, sizeof(destination_port));
++        Slirp *slirp = so->slirp;
++        for (struct socket *udp = slirp->udb.so_next; udp != &slirp->udb;
++             udp = udp->so_next) {
++            if (udp->so_type != IPPROTO_UDP || udp->so_ffamily != AF_INET ||
++                !udp->so_m || udp->so_fport != destination_port) {
++                continue;
++            }
++
++            struct sockaddr_storage peer = udp->fhost.ss;
++            if (sotranslate_out(udp, &peer) < 0 ||
++                ((struct sockaddr_in *)&peer)->sin_addr.s_addr != destination.s_addr) {
++                continue;
++            }
++            struct sockaddr_in local;
++            socklen_t local_length = sizeof(local);
++            if (getsockname(udp->s, (struct sockaddr *)&local, &local_length) == 0 &&
++                local.sin_family == AF_INET && local.sin_port == source_port) {
++                icmp_forward_error(udp->so_m, response[0], response[1], 1, NULL, &sender);
++                return;
++            }
++        }
++    }
++}
++#endif
++
+ void icmp_receive(struct socket *so)
+ {
++#ifdef __APPLE__
++    icmp_receive_darwin(so);
++#else
+     struct mbuf *m = so->so_m;
+     struct ip *ip = mtod(m, struct ip *);
+     int hlen = ip->ip_hl << 2;
+@@ -544,4 +690,5 @@
+         so->so_m = NULL; /* Don't m_free() it again! */
+     }
+     icmp_detach(so);
++#endif
+ }
+--- a/src/ip_icmp.h
++++ b/src/ip_icmp.h
+@@ -176,6 +176,9 @@
+ 
+ /* Handle ICMP data from the ICMP socket, and forward it to the guest (using so_m as reference) */
+ void icmp_receive(struct socket *so);
++#ifdef __APPLE__
++void icmp_listen_udp(Slirp *slirp);
++#endif
+ 
+ /* Forget about this pending ICMP request */
+ void icmp_detach(struct socket *so);
+--- a/src/udp.c
++++ b/src/udp.c
+@@ -170,7 +170,19 @@
+     /*
+      * Locate pcb for datagram.
+      */
++#ifdef __APPLE__
++    /* Keep the guest header for each destination port: standard traceroute
++     * sends several probes from one guest port before ICMP errors arrive. */
++    struct sockaddr_storage peer = { 0 };
++    struct sockaddr_in *peer4 = (struct sockaddr_in *)&peer;
++    peer4->sin_len = sizeof(*peer4);
++    peer4->sin_family = AF_INET;
++    peer4->sin_addr = ip->ip_dst;
++    peer4->sin_port = uh->uh_dport;
++    so = solookup(&slirp->udp_last_so, &slirp->udb, &lhost, &peer);
++#else
+     so = solookup(&slirp->udp_last_so, &slirp->udb, &lhost, NULL);
++#endif
+ 
+     if (so == NULL) {
+         /*
+@@ -225,6 +237,9 @@
+     /*
+      * Now we sendto() the packet.
+      */
++#ifdef __APPLE__
++    icmp_listen_udp(slirp);
++#endif
+     if (sosendto(so, m) == -1) {
+         m->m_len += iphlen;
+         m->m_data -= iphlen;

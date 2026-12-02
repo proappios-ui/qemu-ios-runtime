@@ -1,0 +1,1 @@
+This directory records the build support and ABI reference used for this snapshot. For a complete rebuild, use the matching source Release asset, which includes the original archives and the SourceBuild/prepare-workdir.sh launcher. Normal consumer app builds embed the frozen binaries and do not execute a source rebuild.

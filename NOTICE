@@ -1,0 +1,19 @@
+QEMU iOS Runtime — source snapshot 2026-12-02
+
+QEMU 10.0.12-utm is based on the UTM QEMU fork and is distributed under
+GNU GPL version 2, subject to the source file licensing information.
+QEMU is a trademark of Fabrice Bellard. No upstream endorsement is implied.
+
+The included dependency sources retain their respective licenses and notices.
+See component-notices.json and Licenses/. The native OpenSSL 1.1.1b component
+uses the OpenSSL and Original SSLeay licenses, not Apache-2.0.
+
+The app-specific Darwin IPv4 libslirp patch is included with the original
+libslirp source and copyright terms. Build support derived from UTM retains
+its upstream license notices. Repository-level notices do not relicense
+independently licensed components.
+
+This source snapshot does not contain Network Tools AI's proprietary Swift
+application, backend PHP, user logs, Apple signing identities or credentials.
+The original public UTM source archive is retained as a pinned build input;
+its upstream application files are not Network Tools AI source code.

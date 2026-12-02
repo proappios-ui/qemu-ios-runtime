@@ -1,0 +1,17 @@
+{
+  "snapshot": "2026-12-02",
+  "repository": "https://github.com/proappios-ui/qemu-ios-runtime",
+  "release_tag": "ios-arm64-2026-12-02",
+  "assets": [
+    {
+      "filename": "qemu-ios-runtime-sources-2026-12-02.tar.gz",
+      "sha256": "0c81190fdd27104d3c6016a179667865c86238a67803878bbd4f453b5865e05c",
+      "bytes": 229994982
+    },
+    {
+      "filename": "qemu-ios-runtime-binaries-dSYMs-2026-12-02.zip",
+      "sha256": "83221a72bb69847f862aba36b57341c09b8cdf355bc4fba69950933cba5ff1b6",
+      "bytes": 141848776
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-02",
+  "runtime": "UTM v5.0.9-2 / QEMU 10.0.12-utm, arm64 iOS, no JIT",
+  "policy": "Frozen project runtime; replace only on explicit user request.",
+  "frameworks": [
+    {
+      "framework": "crypto.1.1",
+      "uuid": [
+        [
+          "9856DFFA-03C8-328E-90F8-3027F370DBDE",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "276ba48a2b3917a1465530a9af7e83c22cd43bf414c1844bc45b5239a4356782",
+      "dwarf_sha256": "af01e8276bb10ed331bb756ac56ef69726b37a3fef73261229b0b840a83f5de9",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "1561D6CC-0BEE-36E1-BC05-2CD22CFE456E",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "epoxy.0",
+      "uuid": [
+        [
+          "AF51DAEC-6539-3E27-84ED-2A5D5852BA36",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "d33b6bac31e5a5c10b6ad0785d9bb821f837f8e5e32006c3a8f2a50ddc9eac33",
+      "dwarf_sha256": "3d887cb162cd9a75bc562b4025a9edb2ccb1088d1959221ac0404b0d31391adc",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "591AA206-55FC-3359-91FB-4681B03FD69B",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "ffi.8",
+      "uuid": [
+        [
+          "8264A891-41DC-38F5-9D8C-3F2B97069362",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "cfa6bf7943e97667d5fc16436d766beb4a9fe9c7a2b853b6c2e6e00c5149036e",
+      "dwarf_sha256": "844df7be5f1d52011cde65b45959af91acc05c6097be475074c3935f8a5efdb1",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "9E9C5C8E-9AD4-31AB-8C31-C9D1C6B5C5D6",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "gio-2.0.0",
+      "uuid": [
+        [
+          "2CAC4374-F384-39CE-8499-EBA30EAC48A3",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "629009b7ba92abe349fbe5f91d940ab0257c169536c3bdbf13286870cef7959f",
+      "dwarf_sha256": "34561bbd21a5339a428b0281f9fa6fc4197c5d1e17e5213592ec32669a83bceb",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "9CA530A7-CAAC-3352-9A77-8A54AD1F8B32",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "glib-2.0.0",
+      "uuid": [
+        [
+          "80CA8407-5C69-3553-A6AA-FFED9A80716F",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "78d80b56a3750447a226591fc2508eed3f82f24e48f6d4a0934f68b949b163a6",
+      "dwarf_sha256": "b8fd902aa0523bb95de310163983437b9c8a3ea3412aa070c007c8296c76d99e",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "C8442EB3-0DB6-3D43-A526-D375722F36C4",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "gmodule-2.0.0",
+      "uuid": [
+        [
+          "ABD63A42-E1C7-3F96-846B-33C9800CAF3B",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "c594f40f92c5a74360296a3f493cbb012eb047a2fff2951327f58d8006a414b1",
+      "dwarf_sha256": "eb603185e67d10b790ec7910c5f0d4ef3c037debd4b36c5328da0b02e88a0e29",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "6877DCA0-B8FF-3B24-92BA-54FF274E74B5",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "gobject-2.0.0",
+      "uuid": [
+        [
+          "D1B453B9-A4E2-331A-85D6-7000AB36E4E8",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "3e5b97431459fac5f4404ecb7ab39bc0119562f2e72526d8fc5b4bf70192d5bf",
+      "dwarf_sha256": "d91c6d85d9c71d61406bec7778f849b8caa4634f058698609baf34c8f1652154",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "5DFA9214-AE7D-3A23-BA33-2E64D7D99CC5",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "gstapp-1.0.0",
+      "uuid": [
+        [
+          "1AAFED2B-F25C-32D9-805F-804A571C9D9E",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "17b986dddae14974a47cca6be157af34ac43ff4af0646160ae0a4dfa7f9eb981",
+      "dwarf_sha256": "25619a2c1069313048040c6ab7f9ea14d656c9a791b1def34242393bdea3daca",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "86DC32A4-18EF-3662-8400-677F960F248D",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "gstbase-1.0.0",
+      "uuid": [
+        [
+          "D6D21354-4683-30D6-89DD-BC4BE33121AE",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "93e2e51146352d17e2ba66509ff1701e3541053f91752dea5a877039056b9852",
+      "dwarf_sha256": "466d7686f7467f0b11c473dff92fcc6b3c42a4c2cc48906de87c60a69faecd77",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "09E92D95-4B68-3623-B12A-FF8C15A4C98F",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "gstreamer-1.0.0",
+      "uuid": [
+        [
+          "3302D468-7B8A-349F-A0FF-DB22179BBAD4",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "5e43ce140f738c27c590a75c3dbd4b37a755579a81bd75a3fc8ac97ece38da70",
+      "dwarf_sha256": "7a86c7b50cc3691250b362a980280b0b7326fcdf30b92cdca8a3c9ec16e27fba",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "63B183D2-BD1B-397E-9A53-33100999ADB5",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "iconv.2",
+      "uuid": [
+        [
+          "E925EC3E-04DD-3896-895D-AB2ECB359A0B",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "952269b2d4442de438099d0c86817d06e4287d8181049eadb7c0df24160512d4",
+      "dwarf_sha256": "be645edca60e498216d9639f016f216bec71790af68e288ce19a12afd7520f74",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "6FCDCD54-D84E-3823-94CB-ABC6F8C21A58",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "intl.8",
+      "uuid": [
+        [
+          "F0014C8C-1A51-3191-B86B-C979F2365C75",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "9903a0fc9465178faa1b90e01228d4d86328ba596f2d1b0f1816a61e23a60be4",
+      "dwarf_sha256": "4df84bb3c1da6cf2b3b300f7f602c52a9205fd4619126ee0d233f9eab843c60a",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "1E6FB3AF-CF0C-31BD-95B8-DAE08FC9A6DE",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "jpeg.62",
+      "uuid": [
+        [
+          "3D3EE05B-9D89-37DD-85A5-B6E28558B800",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "ce71396e7111d38eb240beb493981d1d050fa22bfaea0767a3913a0cefbf7bde",
+      "dwarf_sha256": "86dc4a9735af9fa66c4b3153612a32df44d57d8c10a1bba38e93f03008a1e240",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "C54A1891-15BC-3647-99DD-53E644969369",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "opus.0",
+      "uuid": [
+        [
+          "9ABF8893-93AF-31CF-83B2-3CCE94F19272",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "6bc2bc186f6891088bd0f6a9b23e6b19bd126061296a1e50c48201f486115f43",
+      "dwarf_sha256": "f9404e5452d21abb6cc3ab2ee563a5f7a66b44eaa2e46b96d7633b9fcb40709e",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "DD767123-EE9F-375B-87B4-2833B5AED7BD",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "pixman-1.0",
+      "uuid": [
+        [
+          "7759F305-1CBA-3B07-8CBF-78DA993CBFCF",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "35bd037dbae1f51dc4db82574e91ca835a403cc7ff4d28f78461c712155dc6e0",
+      "dwarf_sha256": "c853582a68335f16de8ee50aa8b0ed65f2d6a4d593a61a8335619bd4871239ed",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "F8D49540-7676-3DD4-9F22-C8F399FCE978",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "qemu-aarch64-softmmu",
+      "uuid": [
+        [
+          "9C497099-8CED-3EC2-9A18-D20CD9D8365D",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "d6935d9331eaba945edaf8ce03efbdecd7be15bdea4ed0855aff6331ea80a90f",
+      "dwarf_sha256": "aae540f5a4a0ee0d02f83f83a6f54c75e9d683a04dcd962d5f485190075e36ce",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "D7F8913A-3A40-330B-87D4-1952A3CA64C0",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "slirp.0",
+      "uuid": [
+        [
+          "BA788643-5EF9-3058-B48D-1F21A9C2B008",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "eb82229c52653c8f3020d8ad2a72c1c94e65bbf18802e3a30275e79d369e2ccb",
+      "dwarf_sha256": "d3e138120890faf6b8a500766109221aec6109c2d7cccded8b8d6a5ccd7bc6f3",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "A3F4F220-B608-33D9-B20B-FFE23ADC7C8C",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "spice-server.1",
+      "uuid": [
+        [
+          "3B310371-652A-332A-A267-8B2E892C434C",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "567a98df0cd276d791c0d91d4e3e4e16daf5ffb02eecbd2eb7feef9f7ed781bd",
+      "dwarf_sha256": "c93f020f869d1b3d92eda38548e5f3e050f273a98037ceb3c20828f9c5f53cbc",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "88A8AEB1-2B2E-319F-9003-9273449F510B",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "ssl.1.1",
+      "uuid": [
+        [
+          "F4B812D5-B46C-39E2-B324-A4D815DE7CDF",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "4a8ce15e48ff97e416d5ded745d19998c6f07f35accd50e07929aa35467b86f1",
+      "dwarf_sha256": "5cd399b34efd5f7d35cd7163c3cfbb480cd4129f0fcb247568374526d780733c",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "11A70237-ADB9-38CA-9EDA-8A8D8BD6B807",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "virglrenderer.1",
+      "uuid": [
+        [
+          "8CDDAF63-B7B7-35B5-8D32-4A3E785950E9",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "f0e4e21788c940cfad9994af7078895f1553f4208abe137167714e27b424c8b8",
+      "dwarf_sha256": "3748f3ea393232614af45940700a1ade61f1c8238c81324d62b326f8634da3a1",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "E53695AA-6CC4-3355-A8A4-5B43951B7334",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "vulkan.1",
+      "uuid": [
+        [
+          "5D8EAEFD-FA86-3012-BDB5-55A52E9E6F5C",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "b3bb2afc0d2aebfc1da2afb11d04727a703ab60f57f05b75957b3dc603e32977",
+      "dwarf_sha256": "d27274c3e3f434ebce84c31c7a785c25ec6018a3d7603a4c13838057b4790be3",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "ACA00D31-298D-3998-A2EB-1769BA8A9A39",
+          "arm64"
+        ]
+      ]
+    },
+    {
+      "framework": "zstd.1",
+      "uuid": [
+        [
+          "EF4D463E-A743-37EB-9EBE-D72AF6688A26",
+          "arm64"
+        ]
+      ],
+      "binary_sha256": "73a0b24c82e4225992d7f48c7c0c1df0ba0ab9e5aec5fe344147dd0d4c4128b4",
+      "dwarf_sha256": "9d565474a3a1c915d9323cce5828d3e784c591dd6926254f9e5adf4228f5f125",
+      "removed_exports": [],
+      "original_uuid": [
+        [
+          "427772E0-7420-3573-97CC-96852B006CC7",
+          "arm64"
+        ]
+      ]
+    }
+  ]
+}
