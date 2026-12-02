@@ -1,0 +1,16 @@
+# Large distributions belong in GitHub Releases, not ordinary Git commits.
+*.zip
+*.tar.gz
+*.tar.xz
+*.tar.bz2
+*.apk
+*.dSYM/
+*.framework/
+build-*/
+sysroot-*/
+.DS_Store
+__pycache__/
+
+# These are tiny ABI-reference Info.plist/COPYRIGHT files, not binaries.
+!build-support/reference/Frameworks/*.framework/
+!build-support/reference/Frameworks/*.framework/**
